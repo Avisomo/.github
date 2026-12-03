@@ -18,11 +18,11 @@ Brief description of changes
       `package.json`), or this pull request changes no file of the image. A check fails the pull
       request otherwise.
 
-Which number to raise:
+Which number to raise (standard major.minor.patch, also while the version is 0.x.y):
 
-- **0.x.y:** the minor number for a breaking change, the patch number for every other change.
-- **From 1.0.0:** the major number for a breaking change, the minor number for new behaviour, the
-  patch number for a fix.
+- **Major:** a breaking change.
+- **Minor:** new behaviour or an addition.
+- **Patch:** a fix.
 
 ## Breaking changes
 A change is breaking when another service, a device, or the platform must change with it. A new
